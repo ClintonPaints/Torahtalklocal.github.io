@@ -2,20 +2,30 @@
 body {
   text-align: center;
 }
+  .menu {
+padding-left: 5px;
+text-align: right;
+
+}
+.menuitem {
+padding: 5px;
+}
 </style>
 
-<ul style="text-align: left;">
-  <li>Home</li>
-  <li>Previous</li>
-  <li>Contact</li>
-</ul>
+
+
+<div class="menu">
+<span class="menuitem">Home</span>
+<span class="menuitem">Read</span>
+<span class="menuitem">Contact</span>
+</div>
 
 # Welcome to Torah Talk Local! 
 
 <hr>
 
 ## Daily study:<br>
-<ul>
+<ul style="text-align: left;">
   <li>Daily Torah Portion: </li>
   <li>Two daily Mishnahs: </li>
   <li>One Chapter TANAKH: </li>
