@@ -30,7 +30,7 @@ padding: 5px;
   <li>Two daily Mishnahs: </li>
   <li>One Chapter TANAKH: </li>
   <li>Dof Yomi: </li>
-  <li>Three Chapters Rambam: </li>
+  <li>Three Chapters Rambam: https://1drv.ms/u/c/dd3df767ab2cd005/IQBvIy-_Xh-VTom9_GTc1KA2AZlkaV2yfs9FdZcbP3qF8KY?e=IFz5hp </li>
   <li>Ganzfried-Goldin Kitzur Shulchan Aruch: </li>
   <li>Tanya: </li>
 </ul>
