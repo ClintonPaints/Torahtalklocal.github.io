@@ -17,10 +17,10 @@ padding: 5px;
 <div class="menu">
 <span class="menuitem">Home</span>
 <span class="menuitem">Read</span>
+<span class="menuitem">Zmanim</span>
 <span class="menuitem">Contact</span>
 </div>
 
-# Welcome to Torah Talk Local! 
 
 <hr>
 
@@ -30,13 +30,26 @@ padding: 5px;
   <li>Two daily Mishnahs: </li>
   <li>One Chapter TANAKH: </li>
   <li>Dof Yomi: </li>
-  <li>Three Chapters Rambam: https://1drv.ms/u/c/dd3df767ab2cd005/IQBvIy-_Xh-VTom9_GTc1KA2AZlkaV2yfs9FdZcbP3qF8KY?e=IFz5hp </li>
+  <li>Three Chapters Rambam:</li>
   <li>Ganzfried-Goldin Kitzur Shulchan Aruch: </li>
   <li>Tanya: </li>
 </ul>
 
 <hr>
 
+  ### Top Article
+
+<hr>
+Some textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome text
+<hr>
+More
+
+<hr>
+
+<div style="text-align: left;>
+
 #### Contact<br>
 Email<br>
 Youtube<br>
+
+</div>
