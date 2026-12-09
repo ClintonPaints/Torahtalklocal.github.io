@@ -1,4 +1,7 @@
-<style> 
+<!DOCTYPE html>
+<head>
+  <title>אני קורא תורה</title>
+  <style> 
 body {
   text-align: center;
 }
@@ -11,8 +14,9 @@ text-align: right;
 padding: 5px;
 }
 </style>
-
-
+</head>
+<html>
+<body>
 
 <div class="menu">
 <span class="menuitem"><a href="">Home</a></span>
@@ -25,7 +29,7 @@ padding: 5px;
 
 <hr>
 
-## Daily study:<br>
+<h2>Daily study:</h2><br>
 <ul style="text-align: left;">
   <li>Daily Torah Portion: </li>
   <li>Two daily Mishnahs: </li>
@@ -38,7 +42,7 @@ padding: 5px;
 
 <hr>
 
-### Top Article
+<h3>Top Article</h3>
 
 <hr>
 Some textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome text
@@ -48,7 +52,7 @@ Some textSome textSome textSome textSome textSome textSome textSome textSome tex
 
 <hr>
 
-#### Contact
+<h4>Contact</h4>
 
 <div style="text-align: left;>
   
@@ -56,3 +60,11 @@ Some textSome textSome textSome textSome textSome textSome textSome textSome tex
 <a href="">Youtube</a><br>
   
 </div>
+</body>
+</html>
+
+
+
+
+
+
