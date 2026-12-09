@@ -15,11 +15,11 @@ padding: 5px;
 
 
 <div class="menu">
-<span class="menuitem">Home</span>
-<span class="menuitem">Read</span>
-<span class="menuitem">Zmanim</span>
-<span class="menuitem">Kosher sites</span>
-<span class="menuitem">Contact</span>
+<span class="menuitem"><a href="">Home</a></span>
+<span class="menuitem"><a href="">Read</a></span>
+<span class="menuitem"><a href="">Zmanim</a></span>
+<span class="menuitem"><a href="">Kosher sites</a></span>
+<span class="menuitem"><a href="">Contact</a></span>
 </div>
 
 
