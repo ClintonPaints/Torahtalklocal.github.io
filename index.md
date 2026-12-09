@@ -18,6 +18,7 @@ padding: 5px;
 <span class="menuitem">Home</span>
 <span class="menuitem">Read</span>
 <span class="menuitem">Zmanim</span>
+<span class="menuitem">Kosher sites</span>
 <span class="menuitem">Contact</span>
 </div>
 
@@ -42,14 +43,14 @@ padding: 5px;
 <hr>
 Some textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome text
 <hr>
-More
+
+<a href="">More</a>
 
 <hr>
 
+#### Contact
+
 <div style="text-align: left;>
-
-#### Contact<br>
-Email<br>
-Youtube<br>
-
+<a href="">Email</a><br>
+<a href="">Youtube</a><br>
 </div>
