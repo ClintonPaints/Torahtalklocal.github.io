@@ -54,12 +54,10 @@ Some textSome textSome textSome textSome textSome textSome textSome textSome tex
 
 <h4>Contact</h4>
 
-<div style="text-align: left;>
   
 <a href="">Email</a><br>
 <a href="">Youtube</a><br>
   
-</div>
 </body>
 </html>
 
