@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <head>
   <title>אני קורא תורה</title>
   <style> 
