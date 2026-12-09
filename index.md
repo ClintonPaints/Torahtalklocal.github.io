@@ -38,7 +38,7 @@ padding: 5px;
 
 <hr>
 
-  ### Top Article
+### Top Article
 
 <hr>
 Some textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome textSome text
@@ -51,6 +51,8 @@ Some textSome textSome textSome textSome textSome textSome textSome textSome tex
 #### Contact
 
 <div style="text-align: left;>
+  
 <a href="">Email</a><br>
 <a href="">Youtube</a><br>
+  
 </div>
